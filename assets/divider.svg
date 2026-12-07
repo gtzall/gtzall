@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 60" width="1280" height="60" aria-hidden="true">
+<style>.l{stroke-dasharray:600;stroke-dashoffset:600;animation:d 1.6s forwards}.s{transform-box:fill-box;transform-origin:center;animation:t 3s ease-in-out infinite}
+@keyframes d{to{stroke-dashoffset:0}}@keyframes t{50%{transform:rotate(45deg) scale(.8)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.l{stroke-dashoffset:0}}</style>
+<g fill="none" stroke="#d7192d" stroke-width="1.6" stroke-linecap="round">
+<path class="l" d="M610 30H260"/><path class="l" d="M670 30H1020"/>
+<path d="M260 30c-14 0-18-12-10-17c6-4 13 1 10 7"/><path d="M1020 30c14 0 18-12 10-17c-6-4-13 1-10 7"/>
+</g>
+<g fill="#d7192d"><path class="s" transform="translate(640 30) scale(1.5)" d="M0-10L1.6-1.6 10 0 1.6 1.6 0 10-1.6 1.6-10 0-1.6-1.6Z"/></g>
+</svg>
