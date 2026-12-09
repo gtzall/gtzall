@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://site-production-83166cc5.up.railway.app"><img src="assets/banner.svg" width="100%" alt="Gustavo Almeida, Desenvolvedor Full Stack. ADS na FIAP, Guarulhos, SP."></a>
+<a href="https://site-production-83166cc5.up.railway.app"><img src="assets/banner.svg" width="100%" alt="Gustavo Almeida, Desenvolvedor Full Stack. Análise e Desenvolvimento de Sistemas na FIAP, São Paulo."></a>
 
 <a href="https://site-production-83166cc5.up.railway.app">Portfólio</a> | <a href="https://www.linkedin.com/in/gustavo-almeida-rodrigues">LinkedIn</a>
 
