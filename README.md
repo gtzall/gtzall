@@ -38,23 +38,23 @@ O Node-RED liga a API e o chatbot, o Python calcula rota e bateria, e uma centra
 
 <br>
 
-<a href="https://github.com/gtzall/garimpario/tree/v2"><img src="assets/garimpario.svg" width="100%" alt="Garimpário: roupas penduradas na arara, e a cor da peça escolhida pinta o fundo"></a>
+<a href="https://garimpario-demo.vercel.app"><img src="assets/garimpario.svg" width="100%" alt="Garimpário: roupas penduradas na arara, e a cor da peça escolhida pinta o fundo"></a>
 
 **Garimpário** é um brechó online em que a cor da peça pinta a loja. O texto muda de tom sozinho para continuar legível em qualquer fundo.
 
 Como cada peça é única, o servidor segura a peça quando alguém faz o pedido e devolve se ele for cancelado. O defeito vem anotado antes da compra. É uma loja de demonstração, sem venda real.
 
 **Tecnologias:** React, TypeScript, Node.js e Vercel Blob.<br>
-[Ver o código](https://github.com/gtzall/garimpario/tree/v2)
+[Abrir o Garimpário](https://garimpario-demo.vercel.app) &nbsp; [Ver o código](https://github.com/gtzall/garimpario/tree/v2)
 
 <br>
 
-<a href="https://github.com/gtzall/martins-motors/tree/v2"><img src="assets/martins.svg" width="100%" alt="Martins Motors: três carros entram na tela, um de cada vez"></a>
+<a href="https://martins-motors-demo.vercel.app"><img src="assets/martins.svg" width="100%" alt="Martins Motors: três carros entram na tela, um de cada vez"></a>
 
 **Martins Motors** é o site de uma loja de carros usados. Na entrada, um carro em 3D gira e troca de cor. Depois disso o site vira loja: dá para filtrar, comparar carros, simular financiamento e chamar no WhatsApp. A loja cuida do estoque por um painel próprio.
 
 **Tecnologias:** React, TypeScript, Three.js, Node.js e Vercel Blob.<br>
-[Ver o código](https://github.com/gtzall/martins-motors/tree/v2)
+[Abrir o Martins Motors](https://martins-motors-demo.vercel.app) &nbsp; [Ver o código](https://github.com/gtzall/martins-motors/tree/v2)
 
 <br>
 
