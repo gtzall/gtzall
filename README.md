@@ -8,7 +8,7 @@
 
 Sou desenvolvedor full stack, de São Paulo. Fiz o técnico em Desenvolvimento de Sistemas e hoje curso **Análise e Desenvolvimento de Sistemas na FIAP**.
 
-Gosto de cuidar do projeto inteiro. Começo pelo desenho da tela, porque é por ela que a pessoa entra, e sigo até o servidor e os dados que fazem tudo funcionar. Cada projeto daqui tem cor, letra e jeito próprios.
+Gosto de cuidar do projeto inteiro. Começo pelo desenho da tela e sigo até o servidor e os dados que fazem tudo funcionar. Cada projeto daqui tem cor, letra e jeito próprios.
 
 Procuro **estágio ou vaga em desenvolvimento**, presencial, híbrida ou remota.
 
